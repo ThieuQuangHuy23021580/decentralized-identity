@@ -1,0 +1,16 @@
+# Copy this file to application-local.properties and fill in your values
+# DO NOT commit application-local.properties to Git
+# File này đã được thêm vào .gitignore
+
+# Blockchain Configuration
+# Default Ganache RPC URL
+# Nếu dùng mạng khác, thay đổi URL tương ứng
+blockchain.infura.url=http://127.0.0.1:7545
+
+# Your wallet private key (WITH 0x prefix)
+# ⚠️ NEVER share this key or commit it to Git!
+# Sử dụng private key lấy từ Ganache
+blockchain.private.key=0xYOUR_GANACHE_PRIVATE_KEY
+
+# Contract address (set after deployment)
+blockchain.contract.address=YOUR_CONTRACT_ADDRESS_HERE
